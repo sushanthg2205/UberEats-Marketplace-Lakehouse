@@ -37,3 +37,9 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Generated source datasets
+data/source/
+
+# Generated validation report
+data/validation_report.csv
