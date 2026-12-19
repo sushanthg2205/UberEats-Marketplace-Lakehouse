@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Databricks
+.databricks/
+*.log
+
+# Spark and processing
+spark-warehouse/
+metastore_db/
+
+# Checkpoints
+data/checkpoints/
+checkpoints/
+
+# Temporary files
+temp/
+tmp/
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
